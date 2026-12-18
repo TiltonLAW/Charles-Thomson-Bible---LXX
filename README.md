@@ -13,32 +13,4 @@ Some before me tried this, but since it was prior to 2023, I believe they were a
 Github won't let me post all of the source material due to a 25MB limit, but I am tring to get as much here as possible so people can proof it.
 
 
-THE HOLY BIBLE,
-
-CONTAINING
-THE OLD AND NEW COVENANT,
-
-COMMONLY CALLED
-THE OLD AND NEW TESTAMENT:
-
-TRANSLATED FROM 
-THE GREEK.
-
-BY CHARLES THOMSON,
-
-Late Secretary to the Congress of the United States.
-
- 
-GENESIS TO REVELATION
-
- 
-PHILADELPHIA:
-
-[ORIGINALLY]
-
-PRINTED BY JANE AITKEN, No. 71, NORTH THIRD STREET.
-
- 
-
-1808.
-
+<img width="1132" height="1450" alt="Screenshot 2026-12-18 002555" src="https://github.com/user-attachments/assets/3edde6ba-51a6-4489-a261-d8d69001039e" />
