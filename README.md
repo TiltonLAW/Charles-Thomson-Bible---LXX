@@ -14,20 +14,31 @@ Github won't let me post all of the source material due to a 25MB limit, but I a
 
 
 THE HOLY BIBLE,
+
 CONTAINING
 THE OLD AND NEW COVENANT,
+
 COMMONLY CALLED
 THE OLD AND NEW TESTAMENT:
+
 TRANSLATED FROM 
 THE GREEK.
+
 BY CHARLES THOMSON,
+
 Late Secretary to the Congress of the United States.
+
  
 GENESIS TO REVELATION
+
  
 PHILADELPHIA:
+
 [ORIGINALLY]
+
 PRINTED BY JANE AITKEN, No. 71, NORTH THIRD STREET.
+
  
+
 1808.
 
